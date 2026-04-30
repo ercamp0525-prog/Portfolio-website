@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethan — Network & Sysadmin</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">ethan<span class="accent">.</span></span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-inner">
+      <p class="hero-label">Network &amp; Systems Administrator</p>
+      <h1 class="hero-title">Hi, I'm <span class="accent">Ethan.</span></h1>
+      <p class="hero-sub">
+        I design, deploy, and maintain reliable network infrastructure and server environments — keeping systems secure, performant, and always on.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="grid-graphic">
+        <div class="node n1"></div>
+        <div class="node n2"></div>
+        <div class="node n3"></div>
+        <div class="node n4"></div>
+        <div class="node n5"></div>
+        <svg class="lines" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+          <line x1="160" y1="160" x2="60"  y2="60"  class="line" />
+          <line x1="160" y1="160" x2="260" y2="60"  class="line" />
+          <line x1="160" y1="160" x2="40"  y2="220" class="line" />
+          <line x1="160" y1="160" x2="280" y2="240" class="line" />
+          <line x1="60"  y1="60"  x2="260" y2="60"  class="line dim" />
+          <line x1="40"  y1="220" x2="280" y2="240" class="line dim" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <span class="skill-icon">⬡</span>
+          <h3>Networking</h3>
+          <p>TCP/IP, VLANs, VPNs, Routing &amp; Switching, Firewalls, DNS/DHCP,Juniper</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">⬡</span>
+          <h3>Systems</h3>
+          <p>Windows Server, Active Directory, Group Policy, Virtualization (VMware/Hyper-V)</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">⬡</span>
+          <h3>Cloud &amp; Backup</h3>
+          <p>AWS basics, Azure AD, cloud backups, disaster recovery planning &amp; RTO/RPO strategies</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">⬡</span>
+          <h3>Security</h3>
+          <p>Patch management, access control, network segmentation, vulnerability scanning, incident response</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2022 — Present</span>
+            <span class="timeline-dot"></span>
+          </div>
+          <div class="timeline-body">
+            <h3>Systems Administrator <span class="at">@ Your Company</span></h3>
+            <p>Managed on-prem and hybrid infrastructure for 200+ users. Maintained uptime SLAs, automated routine maintenance tasks with Ansible, and led a network segmentation project that reduced lateral movement risk.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2020 — 2022</span>
+            <span class="timeline-dot"></span>
+          </div>
+          <div class="timeline-body">
+            <h3>IT Support Specialist <span class="at">@ Previous Company</span></h3>
+            <p>Provided Tier 1/2 support, deployed workstations via imaging, managed AD accounts and group policies, and documented network topology for a 3-site environment.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2018 — 2020</span>
+            <span class="timeline-dot"></span>
+          </div>
+          <div class="timeline-body">
+            <h3>Help Desk Technician <span class="at">@ First Company</span></h3>
+            <p>Resolved hardware, software, and connectivity issues across a mixed Windows/Mac environment. Maintained asset inventory and assisted with onboarding &amp; offboarding workflows.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Networking</span>
+          </div>
+          <h3>Home Lab Network Redesign</h3>
+          <p>Built a segmented home lab with VLANs, pfSense firewall, managed switches, and a dedicated security VLAN for threat monitoring and pen-testing practice.</p>
+          <a href="#" class="project-link">View Details →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Automation</span>
+          </div>
+          <h3>Ansible Server Provisioning</h3>
+          <p>Wrote a suite of Ansible playbooks to automate the provisioning, hardening, and patch management of Linux servers — cutting setup time from hours to minutes.</p>
+          <a href="#" class="project-link">View Details →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Monitoring</span>
+          </div>
+          <h3>Grafana Observability Stack</h3>
+          <p>Deployed a full Prometheus + Grafana stack for real-time visibility into server health, network throughput, and application metrics with automated alerting.</p>
+          <a href="#" class="project-link">View Details →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container contact-container">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="contact-sub">I'm open to new opportunities, freelance projects, and collaboration. Drop me a message.</p>
+      <div class="contact-links">
+        <a href="mailto:ethan@example.com" class="contact-item">
+          <span class="contact-icon">✉</span>
+          ethan@example.com
+        </a>
+        <a href="https://linkedin.com/in/yourprofile" class="contact-item" target="_blank" rel="noopener">
+          <span class="contact-icon">in</span>
+          linkedin.com/in/yourprofile
+        </a>
+        <a href="https://github.com/yourgithub" class="contact-item" target="_blank" rel="noopener">
+          <span class="contact-icon">gh</span>
+          github.com/yourgithub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Ethan. Built with care.</p>
+  </footer>
+
+</body>
+</html>
